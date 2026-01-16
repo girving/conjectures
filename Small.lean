@@ -1,3 +1,3 @@
 import Small.Fermat
-import Small.PvNP
+import Small.PvNPpoly
 import Small.Riemann
